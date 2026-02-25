@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>PerceiverS: A Multi-Scale Perceiver for Long-Term Expressive Symbolic Music Generation</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,700,900"> 
+  <link rel="stylesheet" href="fonts/icomoon/style.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/magnific-popup.css">
+  <link rel="stylesheet" href="css/jquery-ui.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mediaelement@4.2.7/build/mediaelementplayer.min.css">
+  <link rel="stylesheet" href="css/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-navbar py-4" role="banner">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-4 d-flex align-items-center">
+            <a href="index.html" class="d-flex align-items-center" style="text-decoration: none; color: inherit;">
+              <img src="images/logo.png" alt="Logo" style="height: 120px; margin-right: 10px;">
+              <span class="h2 site-logo" style="white-space: normal;">Research Paper Demo</span>
+            </a>
+          </div>          
+          <div class="col-8">
+            <nav class="site-navigation position-relative text-right text-md-right" role="navigation">
+              <ul class="site-menu js-clone-nav d-none d-lg-block">
+                <li class="active"><a href="index.html">Home</a></li>
+                <li><a href="https://arxiv.org/abs/2411.08307">Thesis</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="container pt-5 hero">
+      <div class="row align-items-center text-center text-md-left">
+	    <div class="col-12" style="display: inline-block; width: 100%;">
+	      <h1 class="mb-3 display-3" style="overflow: hidden; text-align: center;">
+	        Perceiver<em>S</em>: A Multi-<em>S</em>cale Perceiver with Effective <em>S</em>egmentation for Long-Term Expressive Symbolic Music Generation
+	      </h1>
+	    </div>
+        <div class="col-lg-4">
+          <p>In this work, we introduced a novel model, <strong>Perceiver<em>S</em></strong>, which builds on the Perceiver AR architecture by incorporating <strong>Effective <em>S</em>egmentation</strong> and a <strong>Multi-<em>S</em>cale</strong> attention mechanism. The <strong>Effective <em>S</em>egmentation</strong> approach progressively expands the context segment during training, aligning more closely with autoregressive generation and enabling smooth, coherent generation across ultra-long symbolic music sequences. The <strong>Multi-<em>S</em>cale</strong> attention mechanism further enhances the model's ability to capture both long-term structural dependencies and short-term expressive details.</p>
+          <p>All music pieces are presented in the order they were originally generated, with no selection, filtering, or reordering applied. Click <a href="https://soundcloud.com/perceivers/sets/perceivers-demo-music">here</a> to listen to more demo music.</p>
+          <p>This article has been published in <a href="https://ieeexplore.ieee.org/document/11172710">IEEE Transactions on Audio, Speech and Language Processing</a>.</p>
+        </div>
+        <div class="col-lg-8">
+          <img src="images/1x/asset-1.png" alt="Image" class="img-fluid">    
+        </div>
+      </div>
+    </div>
+
+    <div class="site-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <div class="featured-user mb-5 mb-lg-0">
+              <h3 class="mb-4">Authors</h3>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="https://www.linkedin.com/in/lukeyi" class="d-flex align-items-center">
+                    <img src="images/yungang_yi.png" alt="Yungang Yi" class="img-fluid mr-2" style="width: 40px; height: 40px; border-radius: 50%;">
+                    <div class="podcaster">
+                      <span class="d-block">Yungang Yi</span>
+                      <span class="small">Author & Researcher</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://academics.aut.ac.nz/weihua.li" class="d-flex align-items-center">
+                    <img src="images/weihua_li.png" alt="Dr. Weihua Li" class="img-fluid mr-2" style="width: 40px; height: 40px; border-radius: 50%;">
+                    <div class="podcaster">
+                      <span class="d-block">Dr. Weihua Li</span>
+                      <span class="small">Author & Supervisor</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://academics.aut.ac.nz/matthew.kuo" class="d-flex align-items-center">
+                    <img src="images/matthew_kuo.png" alt="Dr. Matthew Kuo" class="img-fluid mr-2" style="width: 40px; height: 40px; border-radius: 50%;">
+                    <div class="podcaster">
+                      <span class="d-block">Dr. Matthew Kuo</span>
+                      <span class="small">Author & Supervisor</span>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://discover.utas.edu.au/Quan.Bai" class="d-flex align-items-center">
+                    <img src="images/quan_bai.png" alt="Dr. Quan Bai" class="img-fluid mr-2" style="width: 40px; height: 40px; border-radius: 50%;">
+                    <div class="podcaster">
+                      <span class="d-block">Dr. Quan Bai</span>
+                      <span class="small">Author & Advisor</span>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-9">
+            <div class="d-block d-md-flex podcast-entry bg-white mb-5" data-aos="fade-up">
+              <div class="image" style="background-image: url('images/session_1.png');"></div>
+              <div class="text">
+                <h3 class="font-weight-light" style="color: #3ca59d;">Section 1: Original Model</h3>
+                <div class="text-white mb-3">
+                  <span class="text-black-opacity-05">
+                    <small>Dataset: Maestro <span class="sep">/</span> Context Length: 32,768 <span class="sep">/</span> Segmentation: Traditional <span class="sep">/</span> Cross Attention Mask: None</small>
+                  </span>
+                </div>
+                <div class="player">
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section1/sample1.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section1/sample2.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section1/sample3.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section1/sample4.mp3" type="audio/mpeg"></audio><br>
+                </div>
+              </div>
+            </div>
+            
+            <div class="d-block d-md-flex podcast-entry bg-white mb-5" data-aos="fade-up">
+              <div class="image" style="background-image: url('images/session_2.png');"></div>
+              <div class="text">
+                <h3 class="font-weight-light" style="color: #3ca59d;">Section 2: Improvement 1 (<strong>Effective <em>S</em>egmentation</strong>)</h3>
+                <div class="text-white mb-3">
+                  <span class="text-black-opacity-05">
+                    <small>Dataset: Maestro <span class="sep">/</span> Context Length: 32,768 <span class="sep">/</span> Segmentation: Progressive <span class="sep">/</span> Cross Attention Mask: None</small>
+                  </span>
+                </div>
+                <div class="player">
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section2/sample1.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section2/sample2.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section2/sample3.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section2/sample4.mp3" type="audio/mpeg"></audio><br>
+                </div>
+              </div>
+            </div>
+            
+            <div class="d-block d-md-flex podcast-entry bg-white mb-5" data-aos="fade-up">
+              <div class="image" style="background-image: url('images/session_3.png');"></div>
+              <div class="text">
+                <h3 class="font-weight-light" style="color: #3ca59d;">Section 3: Improvement 1 + Improvement 2 (<strong>Multi-<em>S</em>cale</strong>)</h3>
+                <div class="text-white mb-3">
+                  <span class="text-black-opacity-05">
+                    <small>Dataset: Maestro <span class="sep">/</span> Context Length: 32,768 <span class="sep">/</span> Segmentation: Progressive <span class="sep">/</span> Cross Attention Mask: Multi-Scale</small>
+                  </span>
+                </div>
+                <div class="player">
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section3/sample1.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section3/sample2.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section3/sample3.mp3" type="audio/mpeg"></audio><br>
+                  <audio controls preload="none" style="max-width: 100%;"><source src="demos/section3/sample4.mp3" type="audio/mpeg"></audio><br>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-section bg-light block-13">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-md-12 text-center">
+            <h2 class="font-weight-bold text-black">Citing This Paper</h2>
+          </div>
+        </div>
+        <div class="text-center p-3 p-md-5 bg-white">
+          <p>To cite this paper, please use the following format:</p>
+          <pre style="text-align: left; display: inline-block;">
+            @ARTICLE{11172710,
+              author={Yi, Yungang and Li, Weihua and Kuo, Matthew M.Y. and Bai, Quan},
+              journal={IEEE Transactions on Audio, Speech and Language Processing}, 
+              title={PerceiverS: A Multi-Scale Perceiver With Effective Segmentation for Long-Term Expressive Symbolic Music Generation}, 
+              year={2025},
+              volume={33},
+              number={},
+              pages={3975-3987},
+              keywords={Music;Transformers;Training;Computational modeling;Annotations;Bars;Context modeling;Attention mechanisms;Recording;Lead;Symbolic music generation;long-term structure;transformer models;cross-attention;self-attention;PerceiverS;effective segmentation;multi-scale attention},
+              doi={10.1109/TASLPRO.2025.3611836}}
+          </pre>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row pt-5 mt-5 text-center">
+          <div class="col-md-12">
+            <p>&copy; 2024 All rights reserved | Based on a template by Colorlib</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/google-analytics.js"></script>
+  <script src="js/audio-control.js"></script>
+  <script src="js/jquery-3.3.1.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/jquery-ui.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/jquery.countdown.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/mediaelement-and-player.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
